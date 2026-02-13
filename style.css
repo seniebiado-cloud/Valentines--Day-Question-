@@ -1,10 +1,14 @@
 /* style.css */
 
+* {
+    box-sizing: border-box; /* Prevents padding from affecting width/height */
+}
+
 body {
     font-family: Arial, sans-serif; /* Fallback font family */
     text-align: center; /* Center-align text */
     margin: 0; /* Remove default margin */
-    background-color: #FADADD; /* Set background color to light pink */
+    background-color: #FADADD; /* Light pink background */
 }
 
 #container {
@@ -12,29 +16,41 @@ body {
     flex-direction: column; /* Stack elements vertically */
     align-items: center; /* Center-align items horizontally */
     justify-content: center; /* Center-align items vertically */
-    height: 100vh; /* Make the container full viewport height */
+    min-height: 100vh; /* Full viewport height */
+    padding: 20px;
 }
 
 #image-container {
-    /* This container will hold the images */
+    margin-bottom: 20px; /* Space below image */
 }
 
 #question {
-    font-family: 'Sacramento', cursive; /* Apply Sacramento font to the question */
-    font-size: 52px; /* Set font size for the question */
+    font-family: 'Sacramento', cursive; /* Sacramento font */
+    font-size: 52px;
+    margin: 20px 0;
 }
 
 #options {
-    margin-top: 20px; /* Add space above the options */
+    margin-top: 20px;
 }
 
 button {
-    padding: 10px 20px; /* Set padding for buttons */
-    margin: 0 10px; /* Set margin around buttons */
-    font-size: 26px; /* Set font size for buttons */
-    font-family: 'Sacramento', cursive; /* Apply Sacramento font to the options */
-    background-color: #FB607F; /* Set button background color */
-    color: white; /* Set text color to white */
-    border: none; /* Remove button border */
-    cursor: pointer; /* Set cursor to pointer on hover */
+    padding: 12px 24px;
+    margin: 10px;
+    font-size: 26px;
+    font-family: 'Sacramento', cursive;
+    background-color: #FB607F;
+    color: white;
+    border: none;
+    border-radius: 8px; /* Rounded corners */
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: #e05570; /* Slightly darker pink */
+}
+
+button:active {
+    transform: scale(0.95); /* Small press effect */
 }
